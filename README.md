@@ -57,3 +57,4 @@ Extend the base functionality by appending specific ingredients and costs to the
 
 
 ### UML
+<img width="1313" height="581" alt="image" src="https://github.com/user-attachments/assets/9db15b9e-8fce-4f53-b618-68a7d122fa03" />
